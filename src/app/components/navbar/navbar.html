@@ -1,0 +1,20 @@
+<p>navbar works!</p>
+<nav class="navbar">
+  <div class="logo">
+    <h2>🎬 MovieApp</h2>
+  </div>
+
+  <ul class="nav-links">
+    <li><a routerLink="/">Home</a></li>
+    <li><a routerLink="/movies">Movies</a></li>
+    <li>
+      <a routerLink="/favorites">
+        Favorites <span class="badge">0</span>
+      </a>
+    </li>
+    <li><a routerLink="/login">Logout</a></li>
+  </ul>
+
+  <!-- Child Search Component -->
+  <app-searchinput></app-searchinput>
+</nav>

@@ -1,0 +1,14 @@
+.movie-detail {
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+}
+
+.movie-detail img {
+  width: 300px;
+  border-radius: 8px;
+}
+
+.details {
+  max-width: 500px;
+}
