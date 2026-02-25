@@ -16,6 +16,6 @@ export class App {
   protected readonly title = signal('movie-app');
 
   isLogged() {
-    return this.authService.yam()
+    return this.authService.logging()
   } 
 }

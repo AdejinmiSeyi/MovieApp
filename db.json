@@ -2,31 +2,51 @@
   "movies": [
     {
       "id": 1,
-      "title": "Inception",
-      "description": "A thief who steals corporate secrets through dream-sharing technology...",
-      "rating": 4.7,
+      "title": "Interstellar",
+      "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity’s survival.",
       "genre": "Sci-Fi",
-      "image": "https://via.placeholder.com/400x600?text=Inception",
-      "isFavorite": false
-    }, 
-
-    {
-      "id": 2,
-      "title": "Conception",
-      "description": "A priiest who steals corporate secrets through dream-sharing technology...",
-      "rating": 4.7,
-      "genre": "Sci-Fi",
-      "image": "https://via.placeholder.com/400x600?text=Inception",
-      "isFavorite": false
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa"
     },
     {
       "id": 2,
-      "title": "deception",
-      "description": "A priiest who steals corporate secrets through dream-sharing technology...",
+      "title": "The Dark Knight",
+      "description": "Batman faces the Joker, a criminal mastermind who wants to plunge Gotham City into anarchy.",
+      "genre": "Action",
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1509347528160-9a9e33742cdb"
+    },
+    {
+      "id": 3,
+      "title": "Inception",
+      "description": "A thief who steals corporate secrets through dream-sharing technology is given a chance at redemption.",
+      "genre": "Thriller",
       "rating": 4.7,
-      "genre": "Sci-Fi",
-      "image": "https://via.placeholder.com/400x600?text=Inception",
-      "isFavorite": false
+      "image": "https://images.unsplash.com/photo-1497032205916-ac775f0649ae"
+    },
+    {
+      "id": 4,
+      "title": "Avengers: Endgame",
+      "description": "The Avengers assemble once more to reverse Thanos’ actions and restore balance to the universe.",
+      "genre": "Superhero",
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1534447677768-be436bb09401"
+    },
+    {
+      "id": 5,
+      "title": "The Shawshank Redemption",
+      "description": "Two imprisoned men bond over a number of years, finding solace and eventual redemption.",
+      "genre": "Drama",
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+    },
+    {
+      "id": 6,
+      "title": "Gladiator",
+      "description": "A former Roman General seeks revenge against the corrupt emperor who murdered his family.",
+      "genre": "Historical",
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1524985069026-dd778a71c7b4"
     }
   ]
 }

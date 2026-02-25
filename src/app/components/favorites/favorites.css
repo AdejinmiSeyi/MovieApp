@@ -1,9 +1,46 @@
 .favorites {
-  padding: 20px;
+  padding: 40px 20px;
+  background-color: #f8fafc;
+  min-height: 100vh;
+}
+
+.favorites h2 {
+  text-align: center;
+  color: #0f172a;
+  margin-bottom: 30px;
 }
 
 .favorite-card {
-  border: 1px solid #ccc;
-  padding: 10px;
-  margin-bottom: 10px;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+  transition: transform 0.2s ease;
+}
+
+.favorite-card:hover {
+  transform: translateY(-5px);
+}
+
+.favorite-card h3 {
+  color: #0f172a;
+}
+
+.favorite-card p {
+  color: #475569;
+}
+
+.favorite-card button {
+  background: #0f172a;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.favorite-card button:hover {
+  background: #38bdf8;
 }

@@ -15,7 +15,7 @@ export class Authservices {
     this.route.navigate(['/movies']);
   }
 
-  yam() {
+  logging() {
     return localStorage.getItem('userEmail');
   }
   

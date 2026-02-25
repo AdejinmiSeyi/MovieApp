@@ -1,5 +1,21 @@
 .error {
-  color: red;
   text-align: center;
-  margin-top: 50px;
+  margin: 100px auto;
+  padding: 40px;
+  max-width: 500px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.1);
+  border-top: 6px solid #38bdf8;
+}
+
+.error h3 {
+  color: #0f172a;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.error p {
+  color: #64748b;
+  font-size: 16px;
 }
