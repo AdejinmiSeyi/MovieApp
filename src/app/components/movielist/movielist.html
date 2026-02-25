@@ -1,13 +1,19 @@
-<p>movielist works!</p>
-<div class="movie-list">
-  <div class="movie-card" *ngFor="let movie of movies">
-    <img src="https://via.placeholder.com/150" alt="movie image" />
-    <h3>Movie Title</h3>
-    <p>Short description of movie...</p>
-    <p><strong>Genre:</strong> Action</p>
-    <p><strong>Rating:</strong> 4.5</p>
 
-    <button class="details-btn">View Details</button>
+<div class="movie-list">
+
+    @for (m of array(); track m.id) {
+
+
+    
+  <div class="movie-card" >
+    <img src="m.image" alt="movie image" />
+    <h3>{{m.title}}</h3>
+    <p>{{m.description}} </p>
+    <p><strong>Genre:{{m.genre}} </strong></p>
+    <p><strong>Rating:{{m.rating}} </strong> </p>
+
+    <button class="details-btn" [routerLink]="['/movies', m.id]">View Details</button>
     <button class="fav-btn">Add to Favorites</button>
   </div>
+}
 </div>

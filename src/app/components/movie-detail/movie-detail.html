@@ -1,13 +1,18 @@
-<p>movie-detail works!</p>
 <div class="movie-detail">
-  <img src="https://via.placeholder.com/300" alt="movie image" />
+
+  @if (movie(); as m) {
+
+
+
+  <img src={{m.image}} alt="movie image" />
 
   <div class="details">
-    <h2>Movie Title</h2>
-    <p>Full movie description goes here...</p>
-    <p><strong>Genre:</strong> Action</p>
-    <p><strong>Rating:</strong> 4.8</p>
+    <h2>{{m.title}}</h2>
+    <p>{{m.description}}</p>
+    <p><strong>Genre:{{m.genre}}</strong> Action</p>
+    <p><strong>Rating:{{m.rating}}</strong> 4.8</p>
 
     <button>Add to Favorites</button>
   </div>
+  }
 </div>
